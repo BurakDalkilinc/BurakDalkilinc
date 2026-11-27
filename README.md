@@ -1,59 +1,43 @@
-## Burak Dalkılınç
+<p align="center">
+  <img src="img/header.png" width="100%" alt="Burak Dalkılınç — oyun ve yazılım geliştirici" />
+</p>
 
-Oyun ve yazılım geliştiriyorum. Şu sıralar Unity 6 ile Steam için çok oyunculu bir kelime oyunu yapıyorum; yanında makine öğrenmesi ve web projeleriyle uğraşıyorum.
+<p align="center">
+  <img src="img/sec_stack.png" width="100%" alt="Kullandıklarım" />
+  <img src="img/stack.png" width="100%" alt="Unity, C#, Python, React, TypeScript, Laravel, PostgreSQL, Docker" />
+</p>
 
-**Kullandıklarım:** Unity · C# · Python · React · TypeScript · Laravel · PostgreSQL · Docker
-
-### Projeler
+<p align="center">
+  <img src="img/sec_projects.png" width="100%" alt="Projeler" />
+</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-**[Kelime Battle Royale](https://github.com/BurakDalkilinc/KelimeOyunu)**<br/>
-<a href="https://github.com/BurakDalkilinc/KelimeOyunu"><img src="https://raw.githubusercontent.com/BurakDalkilinc/KelimeOyunu/master/Steam/Store/header_capsule.png" width="100%" alt="Kelime Battle Royale" /></a>
-20 kişilik battle royale. Sırası gelen oyuncu bir kelime yazar, kelime yaratığa ya da olaya dönüşür, diğerleri kaçar.
-<br/><sub>Unity 6 · C# · Steamworks</sub>
-
+<a href="https://github.com/BurakDalkilinc/KelimeOyunu"><img src="img/card_kelime.png" width="100%" alt="Kelime Battle Royale: 20 kişilik battle royale. Sırası gelen oyuncu bir kelime yazar; kelime yaratığa ya da olaya dönüşür, diğerleri kaçar. Unity 6, C#, Steamworks." /></a>
 </td>
 <td width="50%" valign="top">
-
-**[CV-Matcher](https://github.com/BurakDalkilinc/CV-MATCHER)**<br/>
-Becerileri iş ilanlarıyla eşleştirip her ilan için ona göre düzenlenmiş ayrı bir CV üretir. Olmayan beceriyi eklemez, var olanı öne çıkarır.
-<br/><sub>Python · NLP · bi-encoder / cross-encoder · React</sub>
-
+<a href="https://github.com/BurakDalkilinc/CV-MATCHER"><img src="img/card_cv.png" width="100%" alt="CV-Matcher: becerileri iş ilanlarıyla eşleştirip her ilan için ayrı CV üretir. Python, NLP, bi-encoder, React." /></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-**[Ders Programı Oluşturucu](https://github.com/BurakDalkilinc/dersprogram)**<br/>
-Anketten öğrenci profili çıkarır, greedy yerleştirme ve tavlama benzetimiyle haftalık çalışma programı kurar. Kural tabanlı, LLM yok. [Demo](https://dersprogram-mu.vercel.app)
-<br/><sub>Laravel 12 · PostgreSQL · Docker</sub>
-
+<a href="https://github.com/BurakDalkilinc/dersprogram"><img src="img/card_ders.png" width="100%" alt="Ders Programı: anketten profil çıkarıp greedy yerleştirme ve tavlama benzetimiyle haftalık program kurar. Laravel 12, PostgreSQL, Docker." /></a>
+<a href="https://dersprogram-mu.vercel.app"><img src="img/btn_demo.png" height="30" alt="Demo" /></a>
 </td>
 <td width="50%" valign="top">
-
-**[Film Öneri Sistemi](https://github.com/BurakDalkilinc/film-oneri-sistemi)**<br/>
-Streamlit üzerinde çalışan film öneri sistemi. [Demo](https://film-oneri-sistemi-burakbabavbilgehanbabavebugrababa.streamlit.app/)
-<br/><sub>Python · Streamlit</sub>
-
+<a href="https://github.com/BurakDalkilinc/film-oneri-sistemi"><img src="img/card_film.png" width="100%" alt="Film Öneri Sistemi: Streamlit üzerinde çalışan film öneri sistemi. Python, Streamlit." /></a>
+<a href="https://film-oneri-sistemi-burakbabavbilgehanbabavebugrababa.streamlit.app/"><img src="img/btn_demo.png" height="30" alt="Demo" /></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-**[Paradox Oyun Çevirici](https://github.com/BurakDalkilinc/paradox-oyun-cevirici)**<br/>
-Paradox oyunlarının dil dosyalarını Google Çeviri ya da bir yapay zekâ API'siyle çevirir.
-<br/><sub>Python</sub>
-
+<a href="https://github.com/BurakDalkilinc/paradox-oyun-cevirici"><img src="img/card_paradox.png" width="100%" alt="Paradox Çevirici: Paradox oyunlarının dil dosyalarını Google Çeviri ya da yapay zekâ API'siyle çevirir. Python." /></a>
 </td>
 <td width="50%" valign="top">
-
-**[Portfolyo](https://github.com/BurakDalkilinc/burak-dalkilinc-portfolio)**<br/>
-Kişisel sitem. [burak-dalkilinc-portfolio.vercel.app](https://burak-dalkilinc-portfolio.vercel.app)
-<br/><sub>TypeScript</sub>
-
+<a href="https://github.com/BurakDalkilinc/burak-dalkilinc-portfolio"><img src="img/card_portfolyo.png" width="100%" alt="Portfolyo: kişisel sitem. TypeScript." /></a>
+<a href="https://burak-dalkilinc-portfolio.vercel.app"><img src="img/btn_site.png" height="30" alt="Site" /></a>
 </td>
 </tr>
 </table>
+
