@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/header.png" width="100%" alt="Burak Dalkılınç — oyun ve yazılım geliştirici" />
+  <img src="img/header.png" width="100%" alt="Burak Dalkılınç — yazılım geliştirici" />
 </p>
 
 <p align="center">
