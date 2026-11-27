@@ -10,7 +10,7 @@ Oyun ve yazılım geliştiriyorum. Şu sıralar Unity 6 ile Steam için çok oyu
 <tr>
 <td width="50%" valign="top">
 
-**[Kelime Battle Royale](https://github.com/BurakDalkilinc/KelimeOyunu)**
+**[Kelime Battle Royale](https://github.com/BurakDalkilinc/KelimeOyunu)**<br/>
 <a href="https://github.com/BurakDalkilinc/KelimeOyunu"><img src="https://raw.githubusercontent.com/BurakDalkilinc/KelimeOyunu/master/Steam/Store/header_capsule.png" width="100%" alt="Kelime Battle Royale" /></a>
 20 kişilik battle royale. Sırası gelen oyuncu bir kelime yazar, kelime yaratığa ya da olaya dönüşür, diğerleri kaçar.
 <br/><sub>Unity 6 · C# · Steamworks</sub>
@@ -18,7 +18,7 @@ Oyun ve yazılım geliştiriyorum. Şu sıralar Unity 6 ile Steam için çok oyu
 </td>
 <td width="50%" valign="top">
 
-**[CV-Matcher](https://github.com/BurakDalkilinc/CV-MATCHER)**
+**[CV-Matcher](https://github.com/BurakDalkilinc/CV-MATCHER)**<br/>
 Becerileri iş ilanlarıyla eşleştirip her ilan için ona göre düzenlenmiş ayrı bir CV üretir. Olmayan beceriyi eklemez, var olanı öne çıkarır.
 <br/><sub>Python · NLP · bi-encoder / cross-encoder · React</sub>
 
@@ -27,14 +27,14 @@ Becerileri iş ilanlarıyla eşleştirip her ilan için ona göre düzenlenmiş 
 <tr>
 <td width="50%" valign="top">
 
-**[Ders Programı Oluşturucu](https://github.com/BurakDalkilinc/dersprogram)**
+**[Ders Programı Oluşturucu](https://github.com/BurakDalkilinc/dersprogram)**<br/>
 Anketten öğrenci profili çıkarır, greedy yerleştirme ve tavlama benzetimiyle haftalık çalışma programı kurar. Kural tabanlı, LLM yok. [Demo](https://dersprogram-mu.vercel.app)
 <br/><sub>Laravel 12 · PostgreSQL · Docker</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[Film Öneri Sistemi](https://github.com/BurakDalkilinc/film-oneri-sistemi)**
+**[Film Öneri Sistemi](https://github.com/BurakDalkilinc/film-oneri-sistemi)**<br/>
 Streamlit üzerinde çalışan film öneri sistemi. [Demo](https://film-oneri-sistemi-burakbabavbilgehanbabavebugrababa.streamlit.app/)
 <br/><sub>Python · Streamlit</sub>
 
@@ -43,14 +43,14 @@ Streamlit üzerinde çalışan film öneri sistemi. [Demo](https://film-oneri-si
 <tr>
 <td width="50%" valign="top">
 
-**[Paradox Oyun Çevirici](https://github.com/BurakDalkilinc/paradox-oyun-cevirici)**
+**[Paradox Oyun Çevirici](https://github.com/BurakDalkilinc/paradox-oyun-cevirici)**<br/>
 Paradox oyunlarının dil dosyalarını Google Çeviri ya da bir yapay zekâ API'siyle çevirir.
 <br/><sub>Python</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[Portfolyo](https://github.com/BurakDalkilinc/burak-dalkilinc-portfolio)**
+**[Portfolyo](https://github.com/BurakDalkilinc/burak-dalkilinc-portfolio)**<br/>
 Kişisel sitem. [burak-dalkilinc-portfolio.vercel.app](https://burak-dalkilinc-portfolio.vercel.app)
 <br/><sub>TypeScript</sub>
 
