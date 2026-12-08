@@ -19,15 +19,38 @@ TECH = ["JavaScript", "TypeScript", "Python", "Unity", "C#", "HTML", "CSS",
 
 PROJECTS = [
     {
-        "name": "KelimeOyunu",
-        "desc": "Unity ile geliştirdiğim kelime oyunu. Oyun tarafı C#, sunucu tarafı ASP.NET ve Python.",
-        "tags": ["Unity", "C#", "ASP.NET"],
+        "name": "Kelime Battle Royale",
+        "desc": "20 kişilik battle royale. Sırası gelen oyuncu bir kelime yazar; kelime yaratığa "
+                "ya da olaya dönüşür, diğerleri kaçar.",
+        "tags": ["Unity 6", "C#", "Steamworks"],
     },
     {
-        "name": "CV-MATCHER",
-        "desc": "Becerilerini iş ilanlarıyla eşleştirip her ilana göre ayrı CV üreten sistem. "
+        "name": "CV-Matcher",
+        "desc": "Becerileri iş ilanlarıyla eşleştirip her ilan için ayrı CV üretir. "
                 "Olmayan beceriyi uydurmaz, var olanı ilanın diline göre öne çıkarır.",
-        "tags": ["Python", "JavaScript", "NLP"],
+        "tags": ["Python", "NLP", "Bi-encoder", "React"],
+    },
+    {
+        "name": "Ders Programı",
+        "desc": "Anketten profil çıkarıp greedy yerleştirme ve tavlama benzetimiyle "
+                "haftalık çalışma programı kurar.",
+        "tags": ["Laravel 12", "PostgreSQL", "Docker"],
+    },
+    {
+        "name": "Film Öneri Sistemi",
+        "desc": "Streamlit üzerinde çalışan film öneri sistemi.",
+        "tags": ["Python", "Streamlit"],
+    },
+    {
+        "name": "Paradox Çevirici",
+        "desc": "Paradox oyunlarının dil dosyalarını Google Çeviri ya da yapay zekâ "
+                "API'siyle çevirir.",
+        "tags": ["Python", "Yapay zekâ"],
+    },
+    {
+        "name": "Portfolyo",
+        "desc": "Kişisel sitem.",
+        "tags": ["TypeScript", "Vercel"],
     },
 ]
 
@@ -202,31 +225,31 @@ def main():
     # ── 4. Projeler ────────────────────────────────────────────────────────
     y = 830
     divider(y)
-    cards = [section_label("PROJELER", y + 50)]
+    body.append(f'<g class="fade" style="animation-delay:{delay[0]:.2f}s">{section_label("PROJELER", y + 50)}</g>')
     col_w = (W - 160 - 40) / 2
-    proj_h = 0
-    for i, p in enumerate(PROJECTS[:2]):
-        x = 80 + i * (col_w + 40)
-        lines = wrap(p["desc"], 58)
-        desc = "".join(f'<tspan x="{x + 28}" dy="{0 if j == 0 else 24}">{escape(l)}</tspan>'
-                       for j, l in enumerate(lines))
-        h = 150 + 24 * len(lines)
-        proj_h = max(proj_h, h)
-        tags, _ = tag_row(p["tags"], 0, 0, size=12, pad=11, cls="tag sm")
-        cards.append(
-            f'<rect x="{x}" y="{y + 75}" width="{col_w:.0f}" height="{{H{i}}}" rx="14" fill="#fff" fill-opacity=".03" '
-            f'stroke="#fff" stroke-opacity=".12"/>'
-            f'<text x="{x + 28}" y="{y + 120}" class="pname">{escape(p["name"])}</text>'
-            f'<text x="{x + 28}" y="{y + 156}" class="desc">{desc}</text>'
-            f'<g transform="translate({x + 28},{{T{i}}})">{tags}</g>'
-        )
-    cards_svg = "".join(cards)
-    for i in range(2):
-        cards_svg = cards_svg.replace(f"{{H{i}}}", f"{proj_h}").replace(f"{{T{i}}}", f"{y + 75 + proj_h - 56}")
-    group(cards_svg)
+    row_y = y + 75
+    for r in range(0, len(PROJECTS), 2):
+        row = PROJECTS[r:r + 2]
+        wrapped = [wrap(p["desc"], 58) for p in row]
+        h = 150 + 24 * max(len(l) for l in wrapped)   # aynı satırdaki kartlar eşit boyda
+        cards = []
+        for i, (p, lines) in enumerate(zip(row, wrapped)):
+            x = 80 + i * (col_w + 40)
+            desc = "".join(f'<tspan x="{x + 28}" dy="{0 if j == 0 else 24}">{escape(l)}</tspan>'
+                           for j, l in enumerate(lines))
+            tags, _ = tag_row(p["tags"], 0, 0, size=12, pad=11, cls="tag sm")
+            cards.append(
+                f'<rect x="{x}" y="{row_y}" width="{col_w:.0f}" height="{h}" rx="14" fill="#fff" fill-opacity=".03" '
+                f'stroke="#fff" stroke-opacity=".12"/>'
+                f'<text x="{x + 28}" y="{row_y + 45}" class="pname">{escape(p["name"])}</text>'
+                f'<text x="{x + 28}" y="{row_y + 81}" class="desc">{desc}</text>'
+                f'<g transform="translate({x + 28},{row_y + h - 56})">{tags}</g>'
+            )
+        group("".join(cards))
+        row_y += h + 24
 
     # ── 5. Alt bilgi ───────────────────────────────────────────────────────
-    y = y + 75 + proj_h + 50
+    y = row_y - 24 + 50
     divider(y)
     group(f'<text x="{W / 2}" y="{y + 45}" class="foot" text-anchor="middle">'
           f'İMZANIN ÜZERİNDEN FAREYLE GEÇMEK İÇİN TIKLA  →</text>')
